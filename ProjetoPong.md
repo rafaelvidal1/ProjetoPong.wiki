@@ -12,3 +12,10 @@ Etapa 1: Criação do menu, e das primeiras versões gráficas.
 Etapa 2: implementação da velocidade da bola, mobilidade dos jogadores, adaptação do jogo para dois jogadores. 
 
 Etapa 3: Em uma das versões foi dada a opção de jogar contra bot.
+
+## Classes
+
+
+Evolução: O jogo pode ser aperfeiçoado tanto graficamente como na sua jogabilidade (pode haver 4 jogadores; Na dificuldade pode fazer com que os comandos das teclas se invertam).
+
+Link do vídeo do jogo:
